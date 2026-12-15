@@ -5,6 +5,7 @@
 int main(void) 
 {
     printf("Hello\n");
+    printf("test\n");
 
     return 0;
 }
