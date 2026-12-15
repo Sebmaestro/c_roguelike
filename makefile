@@ -4,7 +4,7 @@ SRC = $(wildcard src/*.c)
 HDR = $(wildcard src/*.h)
 PROGRAM = roguelike
 
-$(PROGRAM): $(SRC)
+$(PROGRAM): $(SRC) $(HDR)
 	$(CC) $(CFLAGS) -o $(PROGRAM) $(SRC)
 
 run: $(PROGRAM)
