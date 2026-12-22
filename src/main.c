@@ -7,5 +7,7 @@ int main(void)
     printf("Hello\n");
     printf("test\n");
 
+    int i = 0;
+
     return 0;
 }
