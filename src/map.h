@@ -3,15 +3,11 @@
 
 #include <stdbool.h>
 #include "player.h"
-
-#define MAP_ROWS 10
-#define MAP_COLS 10
-#define WALL '#'
-#define FLOOR '.'
-#define PLAYER '@'
+#include "config.h"
 
 bool checkLegalMove(int y, int x, char map[][MAP_COLS]);
 void printMap(char map[MAP_ROWS][MAP_COLS], Player player);
-void fillMap(char map[MAP_ROWS][MAP_COLS]);
+void initMap(char map[MAP_ROWS][MAP_COLS]);
+void randomizeMap(char map[][MAP_COLS]);
 
 #endif
