@@ -5,7 +5,7 @@ HDR = $(wildcard src/*.h)
 PROGRAM = roguelike
 
 $(PROGRAM): $(SRC) $(HDR)
-	$(CC) $(CFLAGS) -o $(PROGRAM) $(SRC)
+	$(CC) $(CFLAGS) -o $(PROGRAM) $(SRC) -lncurses
 
 run: $(PROGRAM)
 	@./$(PROGRAM)
